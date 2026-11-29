@@ -24,7 +24,7 @@ The report is built in Power BI, but the look is a dark app-style layout driven 
 
 - **Sales** 3.88M across 5,779 invoices, 96.5K units, average invoice 671
 - **Peak month** 1.06M in one month, against a monthly average of 646K
-- **Gross margin** 16.7%, and **net profit** 449.1K at an 11.4% net margin after 197.6K of expenses
+- **Gross margin** 16.7%, and **net profit** 449.1K at an 11.6% net margin after 197.6K of expenses
 - **Inventory** 3.10M at cost across 1,240 items, of which 799K (26%) has not sold at all
 - **Credit exposure** 80.3% of invoice value is on credit, and one customer alone is 47.7% of gross invoice value
 - **Liquidity** 85K available, built from 32K net cash flow plus 38.6K and 14.4K in two wallets
