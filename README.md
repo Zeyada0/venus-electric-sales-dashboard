@@ -71,3 +71,6 @@ Star schema around the calendar table.
 ## Notes
 
 The report is designed for a 1280x720 canvas. HTML visuals do not render in PDF export or well on mobile, so screenshots are the reference view. Dataset details are not published in this repository.
+
+
+<!-- featured-project -->
